@@ -1,4 +1,4 @@
-
+#petroldiesel
 price = float(input("Price of Petrol (/ltr): "))
 quantity = int(input("Quantity of Petrol (/ltr): "))
 fuel_type = input("Petrol/Diesel: ")

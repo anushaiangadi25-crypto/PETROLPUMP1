@@ -10,7 +10,7 @@ if fuel_type == "Petrol":
 elif fuel_type == "Diesel":
     ethanol = 0.5 * quantity
 
-
+//Petrol_Diesel_Pump 
 
 print(f"{fuel_type}: {price} | Total: {total_fuel_cost:.2f}")
 print(f"Type: {fuel_type}")
